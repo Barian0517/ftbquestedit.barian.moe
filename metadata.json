@@ -1,0 +1,5 @@
+{
+  "name": "FTB Quest Architect 1.20",
+  "description": "A web-based visual editor for Minecraft FTB Quests (1.20.1+). Import SNBT files, visualize quest lines, drag-and-drop to organize, and use Gemini AI to generate quest descriptions.",
+  "requestFramePermissions": []
+}
